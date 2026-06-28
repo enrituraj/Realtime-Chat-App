@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <div id="chat-header">
+    <div class="header-left">
+      <div class="avatar">🤙</div>
+      <div>
+        <div class="header-name">Chat</div>
+        <div class="header-sub"> online</div>
+      </div>
+    </div>
+    <div class="status-dot"></div>
+  </div>
+
+  <div id="room-bar">
+    <label for="room-input">Room</label>
+    <input type="text" id="room-input" name="room-input" placeholder="the-void" autocomplete="off" />
+    <button type="button" id="room-btn">Join</button>
+  </div>
+
+  <div id="message-container">
+  </div>
+
+  <form id="form">
+    <div class="input-wrap">
+      <input
+        type="text"
+        id="message-input"
+        name="message-input"
+        placeholder="say something... or don't"
+        autocomplete="off"
+      />
+    </div>
+    <button type="submit" id="send-btn" aria-label="Send">↑</button>
+  </form>
+
+  <div class="footer-tip">Build by <a href="https://enrituraj.in">Ritu Raj</a></div>
+
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
